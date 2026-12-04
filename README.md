@@ -132,6 +132,10 @@ run number (0 for local builds). The footer shows the version, build time and gi
 `.github/workflows/deploy.yml` publishes to [GitHub Pages](https://kreaton.github.io/CheckYourNumbers/) on every push to `main` (or manually from
 the Actions tab). The page uses a relative `<base href="./">`, so it works in any folder.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE), except the recordings;
