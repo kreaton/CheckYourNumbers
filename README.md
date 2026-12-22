@@ -7,7 +7,7 @@
 ![Installable web app](https://img.shields.io/badge/PWA-installable-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/CheckYourNumbers?style=flat&logo=github&color=yellow)](https://github.com/kreaton/CheckYourNumbers/stargazers)
 
-⭐ If Check Your Numbers earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourNumbers) — it's free, made by one developer, and stars are how other people find it.
+⭐ If Check Your Numbers earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourNumbers) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Check Your Numbers: hear the numbers 0–99 in eight languages, type what you hear or say what you see](images/banner.png)
 
